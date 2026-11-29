@@ -1,0 +1,25 @@
+{
+  "appId": "com.fridgewise.app",
+  "appName": "FRIDGEWISE",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_fridgewise",
+      "iconColor": "#0C6A4E"
+    },
+    "PushNotifications": {
+      "presentationOptions": [
+        "badge",
+        "sound",
+        "alert"
+      ]
+    }
+  }
+}
